@@ -1,5 +1,33 @@
 ﻿export const projects = [
   {
+    
+  title: "NovaDesk: Agentic RAG Assistant",
+  subtitle: "AI assistant for company HR and IT questions",
+  description:
+    "Employees waste time searching policy documents and logging into separate HR and IT systems, and ordinary chatbots cannot answer because they do not know company data and may invent policies. NovaDesk is an agentic RAG assistant that searches the documents, calls HR and IT APIs through tools, and combines both in one answer, with code-level access control so each employee only sees their own data.",
+  problem:
+    "Company knowledge is split between long policy documents and live HR and IT systems. Finding one answer means reading documents, logging in to several systems and asking HR or IT repeatedly, while generic chatbots do not know company data and may invent answers.",
+  solution:
+    "An AI agent that searches documents with a vector database (RAG), calls live APIs through tools, combines both in one reply, protects each user's data in code, and shows every tool it used.",
+  features: [
+    "Semantic document search with source citations (RAG)",
+    "7 tools: documents, leave balance, tickets, ticket creation, date helpers",
+    "Multi-step agent reasoning",
+    "Honest 'not found' answers instead of invented policies",
+    "Per-user security: identity bound in code, ownership checks in the API",
+    "Agent steps panel for explainability",
+  ],
+  tags: ["Python", "LangChain", "RAG", "AI Agents", "ChromaDB", "Groq", "Streamlit"],
+  demo: "https://novadesk-agentic-system-dvifsokhstm69tpnxt3h2k.streamlit.app/",
+  github: "https://github.com/aliraza0321/novadesk-agentic-system",
+  date: "Dec 2026",
+
+
+
+
+  }
+    ,
+    {
     title: "Emotion Detection System",
     description:
       "A real-time facial emotion recognition system built with a convolutional neural network trained on the FER2013 dataset. Classifies live webcam input into seven emotional states with a confidence score, deployed as an interactive web application.",
