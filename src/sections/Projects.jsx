@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+﻿ import { motion } from "framer-motion";
 import ProjectCard from "../components/ProjectCard";
 import { projects } from "../data/projects";
 
@@ -10,7 +10,7 @@ export default function Projects() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: "some" }}
           transition={{ duration: 0.7 }}
         >
           <div className="inline-flex items-center gap-2 mb-3">
@@ -22,21 +22,22 @@ export default function Projects() {
           <h2 className="text-3xl sm:text-4xl font-display font-bold text-ink mb-12">
             Selected <span className="text-gradient">Work</span>
           </h2>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {projects.map((project, idx) => (
-              <motion.div
-                key={project.title}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: (idx % 3) * 0.1 }}
-              >
-                <ProjectCard project={project} />
-              </motion.div>
-            ))}
-          </div>
         </motion.div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.map((project, idx) => (
+            <motion.div
+              key={project.title}
+              className="h-full"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: "some" }}
+              transition={{ delay: (idx % 3) * 0.1 }}
+            >
+              <ProjectCard project={project} />
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
