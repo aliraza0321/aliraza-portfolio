@@ -38,12 +38,40 @@ export default function ProjectCard({ project }) {
         </div>
       </div>
 
-      <h3 className="font-display font-semibold text-lg text-ink mb-2 group-hover:text-accent transition-colors">
+      <h3 className="font-display font-semibold text-lg text-ink mb-1 group-hover:text-accent transition-colors">
         {project.title}
       </h3>
-      <p className="text-sm text-ink/70 leading-relaxed mb-4 flex-grow">
+
+      {project.subtitle && (
+        <p className="text-xs font-medium text-accent mb-2">
+          {project.subtitle}
+        </p>
+      )}
+
+      <p
+        className={`text-sm text-ink/70 leading-relaxed mb-4 ${
+          project.problem || project.solution ? "" : "flex-grow"
+        }`}
+      >
         {project.description}
       </p>
+
+      {(project.problem || project.solution) && (
+        <div className="space-y-2.5 mb-4 p-3 rounded-xl bg-ink/[0.02] border border-ink/10 flex-grow">
+          {project.problem && (
+            <p className="text-xs text-ink/75 leading-relaxed">
+              <span className="font-semibold text-ink">Problem: </span>
+              {project.problem}
+            </p>
+          )}
+          {project.solution && (
+            <p className="text-xs text-ink/75 leading-relaxed">
+              <span className="font-semibold text-ink">Solution: </span>
+              {project.solution}
+            </p>
+          )}
+        </div>
+      )}
 
       <div className="flex flex-wrap gap-2 mb-5">
         {project.tags.map((tag) => (

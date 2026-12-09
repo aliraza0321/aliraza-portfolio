@@ -1,33 +1,31 @@
 ﻿export const projects = [
   {
-    
-  title: "NovaDesk: Agentic RAG Assistant",
-  subtitle: "AI assistant for company HR and IT questions",
-  description:
-    "Employees waste time searching policy documents and logging into separate HR and IT systems, and ordinary chatbots cannot answer because they do not know company data and may invent policies. NovaDesk is an agentic RAG assistant that searches the documents, calls HR and IT APIs through tools, and combines both in one answer, with code-level access control so each employee only sees their own data.",
-  problem:
-    "Company knowledge is split between long policy documents and live HR and IT systems. Finding one answer means reading documents, logging in to several systems and asking HR or IT repeatedly, while generic chatbots do not know company data and may invent answers.",
-  solution:
-    "An AI agent that searches documents with a vector database (RAG), calls live APIs through tools, combines both in one reply, protects each user's data in code, and shows every tool it used.",
-  features: [
-    "Semantic document search with source citations (RAG)",
-    "7 tools: documents, leave balance, tickets, ticket creation, date helpers",
-    "Multi-step agent reasoning",
-    "Honest 'not found' answers instead of invented policies",
-    "Per-user security: identity bound in code, ownership checks in the API",
-    "Agent steps panel for explainability",
-  ],
-  tags: ["Python", "LangChain", "RAG", "AI Agents", "ChromaDB", "Groq", "Streamlit"],
-  demo: "https://novadesk-agentic-system-dvifsokhstm69tpnxt3h2k.streamlit.app/",
-  github: "https://github.com/aliraza0321/novadesk-agentic-system",
-  date: "Dec 2026",
-
-
-
-
-  }
-    ,
-    {
+    title: "BookMind: Document Q&A Assistant with RAG",
+    subtitle: "AI assistant for students to chat with their textbooks",
+    description:
+      "An AI study assistant that answers questions from uploaded PDF textbooks with page citations and chapter filters, generates chapter and whole-book summaries, and creates auto-graded MCQs or short-answer quizzes with a crash-safe index for large books.",
+    problem:
+      "Students waste hours searching textbooks page by page, and general chatbots can invent answers not found in the material.",
+    solution:
+      "Uses Retrieval-Augmented Generation so answers come from the uploaded PDF with page citations, chapter filters, summaries, auto-graded quizzes, and refusals when coverage is missing.",
+    tags: ["Python", "RAG", "LangChain", "Groq", "ChromaDB", "Streamlit", "Pydantic", "pypdf"],
+    github: "https://github.com/aliraza0321/bookmind-q-a-assistant",
+    demo: "https://bookmind-q-a-assistant-ljd45d9szn6jyjdmj5fyee.streamlit.app/",
+  },
+  {
+    title: "NovaDesk: Agentic RAG Assistant",
+    subtitle: "AI assistant for company HR and IT questions",
+    description:
+      "An agentic RAG assistant for company HR and IT workflows that searches policy documents with source citations, calls live tools for leave balances and tickets with code-level access control, and displays agent reasoning steps.",
+    problem:
+      "Company knowledge is split across policy documents and live HR/IT systems, forcing repeated lookups while generic chatbots lack internal data and risk inventing policies.",
+    solution:
+      "Combines vector search over documents with live HR and IT API tools, per-user code-level access control, honest 'not found' responses, and visible agent reasoning steps.",
+    tags: ["Python", "LangChain", "RAG", "AI Agents", "ChromaDB", "Groq", "Streamlit"],
+    github: "https://github.com/aliraza0321/novadesk-agentic-system",
+    demo: "https://novadesk-agentic-system-dvifsokhstm69tpnxt3h2k.streamlit.app/",
+  },
+  {
     title: "Emotion Detection System",
     description:
       "A real-time facial emotion recognition system built with a convolutional neural network trained on the FER2013 dataset. Classifies live webcam input into seven emotional states with a confidence score, deployed as an interactive web application.",
@@ -35,7 +33,6 @@
     github: "https://github.com/aliraza0321",
     demo: "https://emotion-detection-system-pryamhevxcxvxkfj97sl6p.streamlit.app/",
   },
- 
   {
     title: "Spam Detection System",
     description:
@@ -58,9 +55,9 @@
       "A predictive model that estimates the survival probability of passengers aboard the Titanic, utilizing historical data and machine learning classification algorithms to analyze factors influencing survival rates.",
     tags: ["Python", "Scikit-Learn", "Pandas", "Classification"],
     github: "https://github.com/aliraza0321/titanic-survival-prediction",
-    demo:"https://titanic-survival-prediction-ce83x7bptpi9vgn3kgttyy.streamlit.app/",
+    demo: "https://titanic-survival-prediction-ce83x7bptpi9vgn3kgttyy.streamlit.app/",
   },
-{
+  {
     title: "Receipt Calculator App",
     description:
       "A billing and receipt generation tool that automates itemized calculations, built with JavaScript for fast, dependency-free client-side processing.",
@@ -76,7 +73,6 @@
     github: "https://github.com/aliraza0321/Mediflow-system",
     demo: "",
   },
-   
   {
     title: "Hostel Booking Cancellation Prediction",
     description:
@@ -84,6 +80,5 @@
     tags: ["Python", "Scikit-Learn", "Pandas", "Classification"],
     github: "https://github.com/aliraza0321/hotel-booking-cancellation-prediction",
     demo: "",
-  }
-  
+  },
 ];
