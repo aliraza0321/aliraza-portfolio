@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aliraza-portfolio-sand.vercel.app/sitemap.xml
