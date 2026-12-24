@@ -55,7 +55,7 @@ export default function Education() {
                       <h3 className="font-display font-semibold text-lg text-ink">
                         {edu.degree}
                       </h3>
-                      <p className="text-ink/60 text-sm">{edu.school}</p>
+                      <p className="text-base text-ink/70">{edu.school}</p>
                       {edu.note && (
                         <span className="inline-block mt-2 text-xs font-semibold text-accent bg-white/70 px-3 py-1 rounded-full border border-accent/20">
                           ⭐ {edu.note}
@@ -63,7 +63,7 @@ export default function Education() {
                       )}
                     </div>
                   </div>
-                  <span className="md:text-right text-sm font-medium text-ink/50 whitespace-nowrap">
+                  <span className="md:text-right text-base font-medium text-ink/70 whitespace-nowrap">
                     {edu.period}
                   </span>
                 </div>

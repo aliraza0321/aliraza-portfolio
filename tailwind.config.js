@@ -6,25 +6,25 @@ export default {
     extend: {
       colors: {
         accent: {
-          DEFAULT: "var(--accent)",
+          DEFAULT: "rgb(var(--accent-rgb) / <alpha-value>)",
           light: "#5B7CFF",
           dark: "#2A3FCC",
         },
         accent2: {
-          DEFAULT: "var(--accent2)",
+          DEFAULT: "rgb(var(--accent2-rgb) / <alpha-value>)",
           light: "#A78BFA",
           dark: "#5B21B6",
         },
         accent3: {
-          DEFAULT: "var(--accent3)",
+          DEFAULT: "rgb(var(--accent3-rgb) / <alpha-value>)",
           light: "#22D3EE",
         },
-        ink: "var(--ink)",
-        muted: "var(--muted)",
-        surface: "var(--surface)",
-        paper: "var(--paper)",
+        ink: "rgb(var(--ink-rgb) / <alpha-value>)",
+        muted: "rgb(var(--muted-rgb) / <alpha-value>)",
+        surface: "rgb(var(--surface-rgb) / <alpha-value>)",
+        paper: "rgb(var(--paper-rgb) / <alpha-value>)",
         night: "#0A0E1A",
-        night2: "var(--surface)",
+        night2: "rgb(var(--surface-rgb) / <alpha-value>)",
       },
       fontFamily: {
         display: ["Sora", "sans-serif"],

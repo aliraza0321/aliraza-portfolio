@@ -58,7 +58,7 @@ export default function Experience() {
                   </span>
                 </div>
                 <p className="text-gradient font-semibold mb-4">{exp.company} · Remote</p>
-                <ul className="space-y-2 text-ink/70 text-sm leading-relaxed">
+                <ul className="space-y-2 text-base text-ink/70 leading-relaxed">
                   {exp.points.map((point) => (
                     <li key={point} className="flex items-start gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 shrink-0" />
