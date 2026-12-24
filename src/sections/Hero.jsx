@@ -3,9 +3,9 @@ import SocialIcons from "../components/SocialIcons";
 import { FaCode, FaBrain, FaRocket, FaArrowDown } from "react-icons/fa";
 
 const floatingBadges = [
-  { icon: <FaCode />, label: "React", pos: "top-12 left-0" },
-  { icon: <FaBrain />, label: "Agentic AI", pos: "top-32 right-0" },
-  { icon: <FaRocket />, label: "FastAPI", pos: "bottom-16 left-3" },
+  { icon: <FaCode />, label: "React", pos: "-left-2 top-4 sm:left-0 sm:top-12", x: [0, 5, 0, -4, 0], y: [0, -8, 0, 5, 0] },
+  { icon: <FaBrain />, label: "Agentic AI", pos: "-right-2 top-1/2 -translate-y-1/2 sm:right-0 sm:top-32 sm:translate-y-0", x: [0, -5, 0, 4, 0], y: [0, 4, -7, 0, 0] },
+  { icon: <FaRocket />, label: "FastAPI", pos: "-bottom-2 left-0 sm:bottom-16 sm:left-3", x: [0, 4, -4, 0, 0], y: [0, -6, 0, 6, 0] },
 ];
 
 export default function Hero() {
@@ -22,9 +22,9 @@ export default function Hero() {
         <div className="mt-6"><SocialIcons className="text-white/80 [&_a]:text-white/80 [&_a:hover]:text-accent3"/></div>
       </motion.div>
       <motion.div initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .6, delay: .1 }} className="relative flex items-center justify-center lg:justify-end">
-        <motion.div whileHover={{ rotateY: 6, rotateX: -4, scale: 1.025 }} transition={{ type: "spring", stiffness: 160, damping: 18 }} className="relative mx-auto flex h-64 w-64 items-center justify-center sm:h-80 sm:w-80 lg:mr-14 lg:h-[26rem] lg:w-[26rem]" style={{ perspective: 900, transformStyle: "preserve-3d" }}>
-          <motion.div animate={{ rotateZ: 360 }} transition={{ duration: 48, repeat: Infinity, ease: "linear" }} className="absolute inset-1 rounded-full border border-accent3/50" style={{ transform: "rotateX(68deg) scale(1.16)" }}/><motion.div animate={{ rotateZ: -360 }} transition={{ duration: 64, repeat: Infinity, ease: "linear" }} className="absolute inset-4 rounded-full border border-accent2/50" style={{ transform: "rotateY(68deg) scale(1.1)" }}/><div className="absolute -inset-5 rounded-full bg-gradient-accent opacity-35 blur-2xl"/><div className="relative h-full w-full overflow-hidden rounded-full border-4 border-white/30 shadow-2xl"><img src="/mypic.jpeg" width="416" height="416" alt="Ali Raza" className="h-full w-full object-cover"/></div>
-          {floatingBadges.map((badge, index) => <motion.div key={badge.label} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: [0, -8, 0] }} transition={{ opacity: { delay: .25 + index * .12 }, y: { duration: 4 + index, repeat: Infinity, ease: "easeInOut", delay: index * .25 } }} className={`absolute ${badge.pos} hidden items-center gap-2 rounded-2xl border border-white/25 bg-slate-950/70 px-4 py-2.5 text-sm font-semibold text-white shadow-xl backdrop-blur sm:flex`}><span className="text-accent3">{badge.icon}</span>{badge.label}</motion.div>)}
+          <motion.div whileHover={{ rotateY: 6, rotateX: -4, scale: 1.025 }} transition={{ type: "spring", stiffness: 160, damping: 18 }} className="relative mx-auto flex h-64 w-64 items-center justify-center sm:h-80 sm:w-80 lg:mr-14 lg:h-[26rem] lg:w-[26rem]" style={{ perspective: 900, transformStyle: "preserve-3d" }}>
+          <motion.div animate={{ rotateZ: 360 }} transition={{ duration: 48, repeat: Infinity, ease: "linear" }} className="absolute inset-1 rounded-full border border-accent3/50" style={{ transform: "rotateX(68deg) scale(1.16)" }}/><motion.div animate={{ rotateZ: -360 }} transition={{ duration: 64, repeat: Infinity, ease: "linear" }} className="absolute inset-4 rounded-full border border-accent2/50" style={{ transform: "rotateY(68deg) scale(1.1)" }}/><div className="absolute -inset-5 rounded-full bg-gradient-accent opacity-35 blur-2xl"/><motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} className="relative h-full w-full overflow-hidden rounded-full border-4 border-white/30 shadow-2xl"><img src="/mypic.jpeg" width="416" height="416" alt="Ali Raza" className="h-full w-full object-cover"/></motion.div>
+          {floatingBadges.map((badge, index) => <motion.div key={badge.label} initial={{ opacity: 0 }} animate={{ opacity: 1, x: badge.x, y: badge.y }} transition={{ opacity: { delay: .25 + index * .12 }, x: { duration: 5 + index, repeat: Infinity, ease: "easeInOut", delay: index * .25 }, y: { duration: 4 + index, repeat: Infinity, ease: "easeInOut", delay: index * .25 } }} className={`absolute z-10 flex items-center gap-2 rounded-2xl border border-white/30 bg-slate-950/80 px-3 py-2 text-xs font-semibold text-white shadow-xl backdrop-blur sm:px-4 sm:py-2.5 sm:text-sm ${badge.pos}`}><span className="text-accent3">{badge.icon}</span>{badge.label}</motion.div>)}
         </motion.div>
       </motion.div>
     </div>
