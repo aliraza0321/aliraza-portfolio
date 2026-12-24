@@ -13,12 +13,17 @@ const education = [
     school: "Punjab Group of Colleges, Kamoke",
     period: "2022 – 2024",
   },
+  {
+    degree: "Matriculation",
+    school: "Govt High School No. 2, Kamoke",
+    period: "2020 – 2022",
+  },
 ];
 
 export default function Education() {
   return (
-    <section id="education" className="py-24 px-6 bg-white">
-      <div className="max-w-4xl mx-auto">
+    <section id="education" className="py-20 px-5 bg-white md:px-6 md:py-24">
+      <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -35,15 +40,15 @@ export default function Education() {
             Academic <span className="text-gradient">Background</span>
           </h2>
 
-          <div className="space-y-6">
+          <div className="grid gap-5 md:grid-cols-2">
             {education.map((edu) => (
               <motion.div
                 key={edu.degree}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                whileHover={{ y: -2, scale: 1.03 }}
-                className="card-hover group relative bg-gradient-accent-soft rounded-2xl p-6 overflow-hidden"
+                whileHover={{ scale: 1.035 }}
+                className="card-hover group relative bg-gradient-accent-soft rounded-2xl p-7 md:p-8 overflow-hidden border border-accent/10 shadow-lg shadow-slate-900/5"
               >
                 <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-accent opacity-0 group-hover:opacity-100 transition-opacity" />
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
@@ -52,7 +57,7 @@ export default function Education() {
                       <FaGraduationCap />
                     </div>
                     <div>
-                      <h3 className="font-display font-semibold text-lg text-ink">
+                      <h3 className="font-display font-semibold text-xl text-ink">
                         {edu.degree}
                       </h3>
                       <p className="text-base text-ink/70">{edu.school}</p>

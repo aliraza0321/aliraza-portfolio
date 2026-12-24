@@ -5,6 +5,7 @@ function Detail({ title, children }) {
 }
 
 export default function CaseStudy({ project }) {
+  const isStreamlit = project.demo?.includes("streamlit.app");
   useEffect(() => {
     document.title = `${project.title} | Ali Raza`;
     return () => { document.title = "Ali Raza | AI Engineer & Full Stack Developer"; };
@@ -24,7 +25,8 @@ export default function CaseStudy({ project }) {
         <Detail title="Stack"><div className="flex flex-wrap gap-2">{project.tags.map((tag)=><span key={tag} className="rounded-full border border-accent/15 bg-gradient-accent-soft px-3 py-1.5 text-sm text-accent">{tag}</span>)}</div></Detail>
         {project.improve && <Detail title="What I would improve next"><p className="text-base leading-relaxed text-muted"><span className="font-semibold text-ink">Draft for Ali’s approval:</span> {project.improve}</p></Detail>}
       </div>
-      <div className="mt-6 flex flex-wrap gap-5 text-base font-semibold">{project.github && <a className="text-accent hover:underline" href={project.github} target="_blank" rel="noreferrer">Code ↗</a>}{project.demo && <a className="text-accent hover:underline" href={project.demo} target="_blank" rel="noreferrer">Live demo ↗</a>}</div>
+      {isStreamlit && <p className="mt-6 rounded-xl border border-accent/15 bg-gradient-accent-soft px-4 py-3 text-sm leading-relaxed text-ink/75">This demo is hosted on Streamlit and may sleep after inactivity. If you see the wake-up screen, click “Yes, get this app back up!” and wait for the app to load.</p>}
+      <div className="mt-6 flex flex-wrap gap-5 text-base font-semibold">{project.github && <a className="text-accent hover:underline" href={project.github} target="_blank" rel="noreferrer">Code ↗</a>}{project.demo && <a className="text-accent hover:underline" href={project.demo} target="_blank" rel="noreferrer">{isStreamlit ? "Open Streamlit demo ↗" : "Live demo ↗"}</a>}</div>
     </article>
   );
 }
