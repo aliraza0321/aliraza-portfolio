@@ -7,6 +7,7 @@
 body { @apply bg-paper text-ink font-body antialiased overflow-x-hidden; }
 h1,h2,h3,h4 { @apply font-display; }
 html { scroll-behavior:smooth; scroll-padding-top:6rem; }
+section[id] { scroll-margin-top:6rem; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; } }
 ::-webkit-scrollbar { width:10px; }
 ::-webkit-scrollbar-track { background:var(--paper); }
@@ -26,4 +27,7 @@ html { scroll-behavior:smooth; scroll-padding-top:6rem; }
 .dark .bg-white\/85 { background-color:rgba(17,21,39,.9); }
 .dark .bg-white\/95 { background-color:rgba(17,21,39,.97); }
 .dark .text-ink\/70,.dark .text-ink\/80,.dark .text-ink\/75,.dark .text-ink\/60,.dark .text-ink\/50 { color:rgb(var(--muted-rgb) / 1); }
+.dark .text-ink { color:#EEF3F8 !important; }
+.dark .text-ink\/70,.dark .text-ink\/80,.dark .text-ink\/75,.dark .text-ink\/60,.dark .text-ink\/50,.dark .text-muted { color:#B8C4D3 !important; }
+.dark .bg-gradient-accent-soft .text-ink { color:#F3F6FB !important; }
 :focus-visible { outline:3px solid var(--accent3); outline-offset:3px; }
