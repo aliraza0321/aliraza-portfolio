@@ -42,7 +42,7 @@ export default function Education() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                whileHover={{ y: -4, scale: 1.01 }}
+                whileHover={{ y: -2, scale: 1.03 }}
                 className="card-hover group relative bg-gradient-accent-soft rounded-2xl p-6 overflow-hidden"
               >
                 <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-accent opacity-0 group-hover:opacity-100 transition-opacity" />

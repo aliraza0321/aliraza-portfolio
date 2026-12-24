@@ -41,6 +41,7 @@ export default function Experience() {
                 key={exp.role}
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
+                whileHover={{ y: -2, scale: 1.025 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2 }}
                 className="relative card-hover bg-white/80 backdrop-blur rounded-2xl p-6 mb-8 shadow-sm"
