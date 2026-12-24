@@ -1,1 +1,2 @@
-export default function Footer() { return <footer className="border-t border-border py-6"><div className="container-page text-sm text-muted">© {new Date().getFullYear()} Ali Raza</div></footer>; }
+import SocialIcons from "./SocialIcons";
+export default function Footer(){return <footer className="border-t border-white/10 bg-night px-5 py-7 md:px-6"><div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left"><p className="text-sm text-white/65">© {new Date().getFullYear()} Ali Raza</p><a href="/#home" className="text-sm text-accent3 transition-colors hover:text-white">↑ Back to top</a><SocialIcons size={18} className="[&_a]:text-white/60 [&_a:hover]:text-accent3"/></div></footer>;}
